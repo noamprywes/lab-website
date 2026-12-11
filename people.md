@@ -57,6 +57,46 @@ permalink: /people/
 
 <div class="person-entry">
   <div class="person-text">
+    <p><strong>Larissa Potapova</strong><br>
+    PhD Student</p>
+  </div>
+  <div class="person-photo">
+    <img src="/images/People/LarissaPotapova_web.jpg" alt="Larissa Potapova" width="150" style="border-radius: 10px;">
+  </div>
+</div>
+
+<div class="person-entry">
+  <div class="person-text">
+    <p><strong>Munachi Ilechukwu</strong><br>
+    MPhil Student</p>
+  </div>
+  <div class="person-photo">
+    <img src="/images/People/MunachiIlechukwu_web.jpg" alt="Munachi Ilechukwu" width="150" style="border-radius: 10px;">
+  </div>
+</div>
+
+<div class="person-entry">
+  <div class="person-text">
+    <p><strong>Tony Sun</strong><br>
+    MPhil Student</p>
+  </div>
+  <div class="person-photo">
+    <img src="/images/People/TonySun_web.jpg" alt="Tony Sun" width="150" style="border-radius: 10px;">
+  </div>
+</div>
+
+<div class="person-entry">
+  <div class="person-text">
+    <p><strong>Freya Watts</strong><br>
+    Part III Student</p>
+  </div>
+  <div class="person-photo">
+    <img src="/images/People/FreyaWatts_web.jpg" alt="Freya Watts" width="150" style="border-radius: 10px;">
+  </div>
+</div>
+
+<div class="person-entry">
+  <div class="person-text">
     <p><strong>Philipp Becker</strong><br>
     Master's Student, University of Heidelberg</p>
   </div>
@@ -66,6 +106,16 @@ permalink: /people/
 </div>
 
 <h2>Former Students</h2>
+
+<div class="person-entry">
+  <div class="person-text">
+    <p><strong>Alex Braun</strong><br>
+    Visiting PhD Student, <a href="https://www.proteindesign.uni-bayreuth.de/en/" target="_blank" rel="noopener noreferrer">Höcker Lab</a>, University of Bayreuth</p>
+  </div>
+  <div class="person-photo">
+    <img src="/images/People/AlexBraun_web.jpg" alt="Alex Braun" width="150" style="border-radius: 10px;">
+  </div>
+</div>
 
 <div class="person-entry">
   <div class="person-text">
@@ -87,3 +137,9 @@ permalink: /people/
   </div>
 </div>
 
+<h2>Lab Photos</h2>
+
+<div class="lab-photo">
+  <img src="/images/LabPhotos/lab_2026-09.jpg" alt="Prywes Lab members in front of the lab whiteboard, September 2026" style="width: 100%; height: auto; border-radius: 10px; margin-top: 1rem;">
+  <p style="color: #828282; font-size: 0.9rem; margin-top: 0.5rem;">September 2026</p>
+</div>
