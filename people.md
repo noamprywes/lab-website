@@ -45,11 +45,12 @@ permalink: /people/
 <div class="people-container">
   <div class="people-text">
     <h1>Noam Prywes</h1>
-    <p>noamprywes [at] gmail.com</p>
+    <p>Associate Professor, Department of Biochemistry<br>
+    noamprywes [at] gmail.com</p>
     <a class="cv-link" href="/papers/CV_Prywes_070825.pdf" target="_blank">Download CV (PDF)</a>
   </div>
   <div class="people-photo">
-    <img src="/images/People/Noam-Prywes-5.jpg" alt="Noam Prywes" width="150" style="border-radius: 10px;">
+    <img src="/images/People/NoamPrywes_web.jpg" alt="Noam Prywes" width="150" style="border-radius: 10px;">
   </div>
 </div>
 
@@ -101,7 +102,7 @@ permalink: /people/
     Master's Student, University of Heidelberg</p>
   </div>
   <div class="person-photo">
-    <img src="/images/People/PhilippBecker.png" alt="Philipp Becker" width="150" style="border-radius: 10px;">
+    <img src="/images/People/PhilippBecker_web.jpg" alt="Philipp Becker" width="150" style="border-radius: 10px;">
   </div>
 </div>
 
@@ -123,7 +124,7 @@ permalink: /people/
     Part II Student</p>
   </div>
   <div class="person-photo">
-    <img src="/images/People/CalvinCraven.png" alt="Calvin Craven" width="150" style="border-radius: 10px;">
+    <img src="/images/People/CalvinCraven_web.jpg" alt="Calvin Craven" width="150" style="border-radius: 10px;">
   </div>
 </div>
 
@@ -133,7 +134,7 @@ permalink: /people/
     Part II Student</p>
   </div>
   <div class="person-photo">
-    <img src="/images/People/BillHuang.jpeg" alt="Bill Huang" width="150" style="border-radius: 10px;">
+    <img src="/images/People/BillHuang_web.jpg" alt="Bill Huang" width="150" style="border-radius: 10px;">
   </div>
 </div>
 

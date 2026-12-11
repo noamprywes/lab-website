@@ -8,9 +8,9 @@
         srcset="/images/mainPagePhotos/mobile/mainPhoto1.jpg">
       <img 
         id="main-photo"
-        src="/images/mainPagePhotos/mainPhoto1.jpg" 
+        src="/images/mainPagePhotos/mobile/mainPhoto1.jpg" 
         alt="Main photo" 
-        style="width: 95%; max-width: 600px; height: auto; border-radius: 8px; opacity: 0; transition: opacity 1s ease-in;">
+        style="width: 95%; max-width: 600px; height: auto; border-radius: 8px; transition: opacity 1s ease-in;">
     </picture>
   </a>
 </div>
@@ -81,6 +81,8 @@
   const chosenMobile = `${mobileFolder}mainPhoto${randomIndex}.jpg`;
 
   // Load smaller image first for faster perceived load on mobile
+  mainPhoto.style.opacity = 0;
+
   const img = new Image();
   img.src = window.innerWidth <= 600 ? chosenMobile : chosenDesktop;
   img.onload = () => {
@@ -88,4 +90,5 @@
     mobileSource.srcset = chosenMobile;
     mainPhoto.style.opacity = 1;
   };
+  img.onerror = () => { mainPhoto.style.opacity = 1; };
 </script>
