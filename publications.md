@@ -19,6 +19,8 @@ permalink: /publications/
 
 ## Recent Publications
 
+Full list on <a href="https://scholar.google.com/citations?user=nSKubDAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+
 <div class="publication">
 <strong>Prywes N</strong>, Phillips NR, Oltrogge LM, Lindner S, Taylor-Kearney LJ, Tsai Y-CC, et al.  
 <em>A map of the rubisco biochemical landscape.</em> Nature. 2025; 1–6.  

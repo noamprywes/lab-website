@@ -47,6 +47,7 @@ permalink: /people/
     <h1>Noam Prywes</h1>
     <p>Associate Professor, Department of Biochemistry<br>
     noamprywes [at] gmail.com</p>
+    <a class="cv-link" href="https://scholar.google.com/citations?user=nSKubDAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
   </div>
   <div class="people-photo">
     <img src="/images/People/NoamPrywes_web.jpg" alt="Noam Prywes" width="150" style="border-radius: 10px;">
